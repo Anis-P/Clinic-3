@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Our Doctors – CityCare Hospital Mumbai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.filter-bar { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:40px; }
+.filter-btn { padding:8px 20px; border-radius:50px; border:1.5px solid var(--border); background:#fff; font-size:14px; font-weight:600; cursor:pointer; transition:var(--transition); color:var(--text-dark); }
+.filter-btn:hover, .filter-btn.active { background:var(--primary); color:#fff; border-color:var(--primary); }
+.doctors-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+.doc-qual { font-size:12.5px; color:var(--text-gray); margin-bottom:8px; }
+@media(max-width:1024px){ .doctors-grid { grid-template-columns:repeat(3,1fr); } }
+@media(max-width:768px){ .doctors-grid { grid-template-columns:repeat(2,1fr); } }
+@media(max-width:480px){ .doctors-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<div class="emergency-bar">🚨 24/7 Emergency: <a href="tel:1234567890">1234567890</a> &nbsp;|&nbsp; <a href="appointment.html">Book Appointment Online →</a></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="../index.html" class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 3a1 1 0 011 1v3h3a1 1 0 010 2h-3v3a1 1 0 01-2 0v-3H8a1 1 0 010-2h3V7a1 1 0 011-1z"/></svg></div><span class="logo-text">CityCare<span>+</span></span></a>
+      <ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="departments.html">Departments</a></li><li><a href="doctors.html" class="active">Doctors</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <div class="nav-actions"><a href="tel:1234567890" class="emergency-btn">🚨 Emergency</a><a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a><div class="hamburger" id="hamburger"><span></span><span></span><span></span></div></div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu"><a href="../index.html">Home</a><a href="about.html">About Us</a><a href="departments.html">Departments</a><a href="doctors.html">Doctors</a><a href="facilities.html">Facilities</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="appointment.html" style="color:var(--primary);font-weight:700;">📅 Book Appointment</a></div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Meet Our Expert Doctors</h1>
+    <p>120+ board-certified specialists dedicated to your health and wellbeing.</p>
+    <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><span>Our Doctors</span></div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header center">
+      <span class="badge badge-primary">Our Medical Team</span>
+      <h2 class="section-title">India's Leading Specialists</h2>
+      <p class="section-sub">All our doctors are trained at premier institutions and bring decades of clinical expertise.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterDocs('all',this)">All Departments</button>
+      <button class="filter-btn" onclick="filterDocs('cardiology',this)">Cardiology</button>
+      <button class="filter-btn" onclick="filterDocs('neurology',this)">Neurology</button>
+      <button class="filter-btn" onclick="filterDocs('orthopedics',this)">Orthopedics</button>
+      <button class="filter-btn" onclick="filterDocs('pediatrics',this)">Pediatrics</button>
+      <button class="filter-btn" onclick="filterDocs('dental',this)">Dental</button>
+      <button class="filter-btn" onclick="filterDocs('general',this)">General Medicine</button>
+    </div>
+
+    <div class="doctors-grid" id="doctorsGrid">
+
+      <div class="doctor-card" data-dept="cardiology">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Rajesh Sharma" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Rajesh Sharma</div>
+          <div class="doctor-spec">Interventional Cardiologist</div>
+          <div class="doc-qual">MBBS, DM (Cardiology) | AIIMS Delhi</div>
+          <div class="doctor-exp">👨‍⚕️ 22 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.9</span><span class="rating-count">(340 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="neurology">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Dr. Priya Nair" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Priya Nair</div>
+          <div class="doctor-spec">Neurologist</div>
+          <div class="doc-qual">MBBS, DM (Neurology) | CMC Vellore</div>
+          <div class="doctor-exp">👩‍⚕️ 18 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.8</span><span class="rating-count">(280 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="orthopedics">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80" alt="Dr. Amit Patel" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Amit Patel</div>
+          <div class="doctor-spec">Orthopedic Surgeon</div>
+          <div class="doc-qual">MBBS, MS (Ortho) | KEM Mumbai</div>
+          <div class="doctor-exp">👨‍⚕️ 15 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.9</span><span class="rating-count">(210 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="pediatrics">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80" alt="Dr. Sunita Reddy" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Sunita Reddy</div>
+          <div class="doctor-spec">Pediatrician & Neonatologist</div>
+          <div class="doc-qual">MBBS, MD (Pediatrics) | Manipal</div>
+          <div class="doctor-exp">👩‍⚕️ 12 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.8</span><span class="rating-count">(390 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="cardiology">
+        <img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&q=80" alt="Dr. Kavya Krishnan" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Kavya Krishnan</div>
+          <div class="doctor-spec">Cardiac Surgeon</div>
+          <div class="doc-qual">MBBS, MCh (CTVS) | SGPGI Lucknow</div>
+          <div class="doctor-exp">👩‍⚕️ 16 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.9</span><span class="rating-count">(175 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="general">
+        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&q=80" alt="Dr. Vivek Sharma" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Vivek Sharma</div>
+          <div class="doctor-spec">General Physician</div>
+          <div class="doc-qual">MBBS, MD (Internal Medicine)</div>
+          <div class="doctor-exp">👨‍⚕️ 14 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.7</span><span class="rating-count">(450 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="dental">
+        <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=400&q=80" alt="Dr. Anisha Gupta" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Anisha Gupta</div>
+          <div class="doctor-spec">Dental Implantologist</div>
+          <div class="doc-qual">BDS, MDS (Prosthodontics) | Nair Hospital</div>
+          <div class="doctor-exp">👩‍⚕️ 10 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">4.8</span><span class="rating-count">(220 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+      <div class="doctor-card" data-dept="neurology">
+        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&q=80" alt="Dr. Suresh Mehta" class="doctor-img"/>
+        <div class="doctor-info">
+          <div class="doctor-name">Dr. Suresh Mehta</div>
+          <div class="doctor-spec">Neurosurgeon</div>
+          <div class="doc-qual">MBBS, MCh (Neurosurgery) | PGIMER</div>
+          <div class="doctor-exp">👨‍⚕️ 28 Years Experience</div>
+          <div class="doctor-rating"><span class="stars">★★★★★</span><span class="rating-num">5.0</span><span class="rating-count">(520 reviews)</span></div>
+          <a href="appointment.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">Book Appointment</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center mt-32">
+      <a href="appointment.html" class="btn btn-primary btn-lg">📅 Book Appointment with Any Doctor</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE OUR DOCTORS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header center">
+      <span class="badge badge-primary">Why Choose Us</span>
+      <h2 class="section-title">What Makes Our Doctors Special</h2>
+    </div>
+    <div class="grid-4">
+      <div class="facility-card text-center"><div class="facility-icon">🎓</div><h3>Premier Training</h3><p>All doctors trained at AIIMS, CMC, KEM, and other top medical institutes in India and abroad.</p></div>
+      <div class="facility-card text-center"><div class="facility-icon">🌍</div><h3>International Fellowship</h3><p>Many of our specialists hold fellowships from UK, USA, and Australia for cutting-edge expertise.</p></div>
+      <div class="facility-card text-center"><div class="facility-icon">🤝</div><h3>Patient-First Approach</h3><p>Every doctor spends quality time with each patient, explaining diagnoses in simple language.</p></div>
+      <div class="facility-card text-center"><div class="facility-icon">🔬</div><h3>Research-Driven</h3><p>Our doctors publish in peer-reviewed journals and participate in international medical conferences.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:24px;font-weight:800;color:#fff;">CityCare<span style="color:var(--secondary);">+</span> Hospital</div><p>Providing premium healthcare to Mumbai and beyond since 1994.</p><div class="footer-social"><a href="#" class="social-icon">f</a><a href="#" class="social-icon">in</a><a href="#" class="social-icon">tw</a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="doctors.html">Our Doctors</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Departments</h4><ul><li><a href="departments.html#cardiology">Cardiology</a></li><li><a href="departments.html#neurology">Neurology</a></li><li><a href="departments.html#orthopedics">Orthopedics</a></li><li><a href="departments.html#pediatrics">Pediatrics</a></li></ul></div>
+      <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span>📍</span><span>Andheri West, Mumbai – 400053</span></div><div class="footer-contact-item"><span>📞</span><span>1234567890</span></div><div class="footer-contact-item"><span>✉️</span><span>noemail@gmail.com</span></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 CityCare Hospital. All rights reserved.</p></div>
+  </div>
+</footer>
+<button class="back-to-top" id="backToTop">↑</button>
+<script src="../js/main.js"></script>
+<script>
+function filterDocs(dept, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#doctorsGrid .doctor-card').forEach(card => {
+    if (dept === 'all' || card.dataset.dept === dept) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>

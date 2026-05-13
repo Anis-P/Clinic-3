@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Patient Testimonials – CityCare Hospital Mumbai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/style.css"/>
+<style>
+.testi-full-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
+.testi-card-lg { background:#fff; border-radius:var(--radius-lg); padding:32px 28px; box-shadow:var(--shadow-sm); border:1.5px solid var(--border); transition:var(--transition); }
+.testi-card-lg:hover { box-shadow:var(--shadow-lg); transform:translateY(-4px); }
+.testi-dept-tag { display:inline-block; padding:4px 12px; border-radius:50px; font-size:12px; font-weight:700; background:var(--primary-light); color:var(--primary); margin-bottom:14px; }
+.video-testi { background:linear-gradient(135deg,var(--primary) 0%,#1d4ed8 100%); color:#fff; border-radius:var(--radius-lg); padding:32px 28px; display:flex; flex-direction:column; justify-content:space-between; }
+.rating-overview { background:var(--primary); color:#fff; border-radius:var(--radius-lg); padding:40px; text-align:center; }
+@media(max-width:768px){ .testi-full-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<div class="emergency-bar">🚨 24/7 Emergency: <a href="tel:1234567890">1234567890</a> &nbsp;|&nbsp; <a href="appointment.html">Book Appointment Online →</a></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="../index.html" class="logo"><div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm-7 3a1 1 0 011 1v3h3a1 1 0 010 2h-3v3a1 1 0 01-2 0v-3H8a1 1 0 010-2h3V7a1 1 0 011-1z"/></svg></div><span class="logo-text">CityCare<span>+</span></span></a>
+      <ul class="nav-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="departments.html">Departments</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <div class="nav-actions"><a href="tel:1234567890" class="emergency-btn">🚨 Emergency</a><a href="appointment.html" class="btn btn-primary btn-sm">Book Appointment</a><div class="hamburger" id="hamburger"><span></span><span></span><span></span></div></div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu"><a href="../index.html">Home</a><a href="about.html">About Us</a><a href="departments.html">Departments</a><a href="doctors.html">Doctors</a><a href="facilities.html">Facilities</a><a href="contact.html">Contact</a><a href="appointment.html" style="color:var(--primary);font-weight:700;">📅 Book Appointment</a></div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>Patient Testimonials</h1>
+    <p>Real stories of healing, hope, and exceptional care from our patients and their families.</p>
+    <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><span>Testimonials</span></div>
+  </div>
+</div>
+
+<!-- RATING OVERVIEW -->
+<section style="background:var(--bg-light);padding:40px 0;border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center;">
+      <div><div style="font-size:40px;font-weight:800;color:var(--primary);">4.9</div><div class="stars" style="font-size:22px;display:block;">★★★★★</div><div style="font-size:14px;color:var(--text-gray);margin-top:4px;">Overall Rating</div></div>
+      <div><div style="font-size:32px;font-weight:800;color:var(--text-dark);">98%</div><div style="font-size:14px;color:var(--text-gray);margin-top:8px;">Would Recommend</div></div>
+      <div><div style="font-size:32px;font-weight:800;color:var(--text-dark);">2,000+</div><div style="font-size:14px;color:var(--text-gray);margin-top:8px;">Verified Reviews</div></div>
+      <div><div style="font-size:32px;font-weight:800;color:var(--text-dark);">4.9</div><div style="font-size:14px;color:var(--text-gray);margin-top:8px;">Doctor Rating</div></div>
+      <div><div style="font-size:32px;font-weight:800;color:var(--text-dark);">4.8</div><div style="font-size:14px;color:var(--text-gray);margin-top:8px;">Nursing Care</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header center">
+      <span class="badge badge-primary">Patient Stories</span>
+      <h2 class="section-title">Caring for 2,000+ Families Across India</h2>
+    </div>
+    <div class="testi-full-grid">
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">❤️ Cardiology</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Dr. Sharma performed my triple bypass surgery with extraordinary skill. I came in as an emergency case and within hours was in the OT. The cardiac team worked flawlessly. Three months later, I'm walking 5 km every day. CityCare gave me a second life.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Ramesh" class="testi-avatar"/>
+          <div><div class="testi-name">Ramesh Gupta, 58</div><div class="testi-role">Heart Bypass Patient | Mumbai</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">👶 Pediatrics</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">My 3-year-old daughter had severe pneumonia and was admitted to the PICU. Dr. Sunita and her team monitored her around the clock. The nurses were so loving and gentle. My daughter recovered fully in 8 days. I'm eternally grateful to CityCare.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=80&q=80" alt="Meera" class="testi-avatar"/>
+          <div><div class="testi-name">Meera Iyer, 32</div><div class="testi-role">Mother of Patient | Pune</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">🦴 Orthopedics</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I had severe arthritis in both knees and could barely walk. Dr. Amit performed robotic knee replacement on both knees. The surgery was smooth, pain was minimal, and within 3 weeks I was walking without support. Best decision of my life!</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Suresh" class="testi-avatar"/>
+          <div><div class="testi-name">Suresh Patel, 65</div><div class="testi-role">Knee Replacement | Ahmedabad</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">🧠 Neurology</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">My father had a massive stroke at 2 AM. The CityCare emergency team responded within 8 minutes. Dr. Priya administered clot-busting therapy within the golden hour. My father walks and speaks normally today. Their speed literally saved his life.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80" alt="Arjun" class="testi-avatar"/>
+          <div><div class="testi-name">Arjun Menon, 40</div><div class="testi-role">Son of Stroke Patient | Thane</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">🦷 Dental Care</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I got full mouth implants done at CityCare Dental. Dr. Anisha is incredibly skilled and patient. She walked me through each step. The results are phenomenal – I have my confidence back. The team is amazing and pricing is transparent. Highly recommend!</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Nisha" class="testi-avatar"/>
+          <div><div class="testi-name">Nisha Kapoor, 45</div><div class="testi-role">Dental Implant Patient | Delhi</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">💊 General Medicine</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Dr. Vivek helped me manage my Type 2 diabetes so effectively that I've reduced my medication to half in just 6 months. His personalized diet and lifestyle plan actually works. The diabetes clinic at CityCare is outstanding. A life-changing experience.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1545167622-3a6ac756afa4?w=80&q=80" alt="Pradeep" class="testi-avatar"/>
+          <div><div class="testi-name">Pradeep Singh, 52</div><div class="testi-role">Diabetes Management | Nagpur</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">🚨 Emergency Care</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">My husband had a cardiac arrest at home. The CityCare ambulance arrived in 9 minutes. The paramedics kept him alive till they reached the hospital. The emergency team took over seamlessly. He was discharged healthy after 5 days. Heroes, all of them.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?w=80&q=80" alt="Rekha" class="testi-avatar"/>
+          <div><div class="testi-name">Rekha Joshi, 49</div><div class="testi-role">Emergency Care | Borivali</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">❤️ Cardiology</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">The catheterization lab at CityCare is world-class. I had a 95% blockage and Dr. Sharma cleared it with an angioplasty in under 90 minutes. I was discharged the next day feeling like new. The efficiency and care here is simply unmatched in Mumbai.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&q=80" alt="Vikram" class="testi-avatar"/>
+          <div><div class="testi-name">Vikram Malhotra, 61</div><div class="testi-role">Angioplasty Patient | Juhu</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+      <div class="testi-card-lg">
+        <div class="testi-dept-tag">🦴 Orthopedics</div>
+        <div class="testi-quote">"</div>
+        <p class="testi-text">As a state-level cricket player, a ligament tear felt devastating. Dr. Amit's arthroscopic surgery was minimally invasive and recovery-focused. With the physiotherapy team's help, I was back on the field in 14 weeks. CityCare understood the urgency of my return.</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?w=80&q=80" alt="Rohit" class="testi-avatar"/>
+          <div><div class="testi-name">Rohit Desai, 24</div><div class="testi-role">Sports Injury | Mumbai</div><div class="stars" style="font-size:13px;">★★★★★</div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--primary);padding:60px 0;color:#fff;text-align:center;">
+  <div class="container">
+    <h2 style="font-size:32px;font-weight:800;margin-bottom:12px;">Your Story Could Be Next</h2>
+    <p style="font-size:16px;opacity:0.9;margin-bottom:28px;">Join 2,00,000+ families who trust CityCare for their health. Book an appointment today.</p>
+    <a href="appointment.html" class="btn btn-white btn-lg">📅 Book Appointment Now</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div style="font-size:24px;font-weight:800;color:#fff;">CityCare<span style="color:var(--secondary);">+</span> Hospital</div><p>Providing premium healthcare to Mumbai and beyond since 1994.</p><div class="footer-social"><a href="#" class="social-icon">f</a><a href="#" class="social-icon">in</a><a href="#" class="social-icon">tw</a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="doctors.html">Our Doctors</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Departments</h4><ul><li><a href="departments.html#cardiology">Cardiology</a></li><li><a href="departments.html#neurology">Neurology</a></li><li><a href="departments.html#orthopedics">Orthopedics</a></li><li><a href="departments.html#pediatrics">Pediatrics</a></li></ul></div>
+      <div class="footer-col"><h4>Contact Us</h4><div class="footer-contact-item"><span>📍</span><span>Andheri West, Mumbai – 400053</span></div><div class="footer-contact-item"><span>📞</span><span>1234567890</span></div><div class="footer-contact-item"><span>✉️</span><span>noemail@gmail.com</span></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 CityCare Hospital. All rights reserved.</p></div>
+  </div>
+</footer>
+<button class="back-to-top" id="backToTop">↑</button>
+<script src="../js/main.js"></script>
+</body>
+</html>
